@@ -1,4 +1,4 @@
 Welcome to the IT115_Team2 wiki!
 __TOC__
-#(https://github.com/akempley/IT115_Team2/wiki/A-Brief-History-of-Windows
+#(brief history)[https://github.com/akempley/IT115_Team2/wiki/A-Brief-History-of-Windows]
 [test][https://github.com/akempley/IT115_Team2/wiki/A-Brief-History-of-Windows])
