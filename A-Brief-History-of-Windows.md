@@ -1,1 +1,1 @@
-dasd
+The history of the Windows operating system began with Microsoft's 1985 release of Windows 1.0, a graphical shell running on top of MS_DOS. It evolved significantly, with key milestones including the release of Windows 95, which introduced the Start menu and taskbar, and the development of the separate Windows NT line for businesses. Modern versions like Windows 10 and 11 are fully self-contained operating systems with a focus on a modern user interface and universal app support across various devices.
