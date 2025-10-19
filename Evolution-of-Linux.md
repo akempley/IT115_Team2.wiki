@@ -32,11 +32,11 @@ As Linux grew more popular, people realized that the kernel alone wasn't enough 
 
 Throughout the late 1990s and 2000s, Linux gained significant traction in several areas:
 
-### Servers and Enterprise: Companies discovered that Linux was stable, reliable, and cost-effective for running servers. Major tech companies like IBM, Oracle, and Dell began supporting Linux.
+Servers and Enterprise: Companies discovered that Linux was stable, reliable, and cost-effective for running servers. Major tech companies like IBM, Oracle, and Dell began supporting Linux.
 
-### Desktop Computing: While never dominating the desktop market, Linux became a popular alternative to Windows and MacOS, especially among developers and tech enthusiasts. Distributions like Ubuntu (2004) made Linux more accessible to everyday users.
+Desktop Computing: While never dominating the desktop market, Linux became a popular alternative to Windows and MacOS, especially among developers and tech enthusiasts. Distributions like Ubuntu (2004) made Linux more accessible to everyday users.
 
-### Specialized Systems: Linux found homes in many specialized areas, from supercomputers to embedded systems in routers and other devices.
+Specialized Systems: Linux found homes in many specialized areas, from supercomputers to embedded systems in routers and other devices.
 
 ## Modern Impact
 
