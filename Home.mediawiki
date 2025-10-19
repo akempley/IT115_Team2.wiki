@@ -1,7 +1,5 @@
 Welcome to the IT115_Team2 wiki!
-__TOC__
-#(brief history):[https://github.com/akempley/IT115_Team2/wiki/A-Brief-History-of-Windows]
-[test][https://github.com/akempley/IT115_Team2/wiki/A-Brief-History-of-Windows])
 
-#(https://github.com/akempley/IT115_Team2/wiki/A-Brief-History-of-Windows)
-#<a href="https://github.com/akempley/IT115_Team2/wiki/A-Brief-History-of-Windows">link text</a>
+
+#<a href="https://github.com/akempley/IT115_Team2/wiki/Evolution-of-Linux">History of Linux</a>
+#<a href="https://github.com/akempley/IT115_Team2/wiki/A-Brief-History-of-Windows">Breif History of Windows</a>
