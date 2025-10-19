@@ -3,5 +3,5 @@ __TOC__
 #(brief history):[https://github.com/akempley/IT115_Team2/wiki/A-Brief-History-of-Windows]
 [test][https://github.com/akempley/IT115_Team2/wiki/A-Brief-History-of-Windows])
 
-#https://github.com/akempley/IT115_Team2/wiki/A-Brief-History-of-Windows
-#https://github.com/akempley/IT115_Team2/wiki/A-Brief-History-of-Windows
+#(https://github.com/akempley/IT115_Team2/wiki/A-Brief-History-of-Windows)
+#[https://github.com/akempley/IT115_Team2/wiki/A-Brief-History-of-Windows]
