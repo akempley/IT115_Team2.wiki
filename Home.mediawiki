@@ -1,5 +1,5 @@
 Welcome to the IT115_Team2 wiki!
 
-
-#<a href="https://github.com/akempley/IT115_Team2/wiki/Evolution-of-Linux">History of Linux</a>
 #<a href="https://github.com/akempley/IT115_Team2/wiki/A-Brief-History-of-Windows">Breif History of Windows</a>
+#<a href="https://github.com/akempley/IT115_Team2/wiki/Evolution-of-Linux">History of Linux</a>
+#<a href="https://github.com/akempley/IT115_Team2/wiki/Muhamed-topics-on-AI">Mohammed's Ideas on AI</a>
