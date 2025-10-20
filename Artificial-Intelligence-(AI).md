@@ -1,1 +1,1 @@
-kn
+Artificial intelligence (AI) is rapidly transforming the modern world. From virtual assistants and self driving cars to medical and business applications, AI is proving its ability to perform complex tasks that once required human intelligence. This progress raises an important question: will AI ever surpass human intelligence, or will It remain a tool guided by human creativity and values?
